@@ -1,3 +1,5 @@
+> ⚠️ **收敛裁决（2026-12-31）**：本仓为**降级变体（非主线）** — K8s/GHCR 部署变体。企业管理面板域主线 = **YYC3-Administration**（旗舰 #5 · 85% 覆盖铁律 · `@yyc3/admin-shared` 路线）。本仓**不承接新功能**，仅维护/存档。详见 `registry/audits/YYC3-企业管理面板五仓收敛裁决-20261231.md`。
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://via.placeholder.com/800x200/1a1a2e/e0e0e0?text=YYC%C2%B3">
